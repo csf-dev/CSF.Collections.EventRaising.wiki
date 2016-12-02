@@ -1,4 +1,4 @@
-There are presently three available implementations of event-raising collection wrappers (much like [[the event-raising collections they wrap|using-event-raising-collections]]).  You are also [[welcome to write/contribute your own|extending-event-raising-collection-wrappers]].
+There are presently three available implementations of event-raising collection wrappers (much like [[the event-raising collections they wrap|using-event-raising-collections]]).  You are also [[welcome to write/contribute your own|extending-event-raising-collections]].
 
 * `CSF.Collections.EventRaising.EventRaisingCollectionWrapper<T>`
 * `CSF.Collections.EventRaising.EventRaisingListWrapper<T>`
