@@ -1,4 +1,3 @@
-# Event-raising collections
 Event-raising collections are implementations of `ICollection<T>`, including `IList<T>` and `ISet<T>`, which additionally expose C♯ **events** which are triggered when the collection is modified.  This is particularly useful where *business logic must be executed* whenever the state of the collection is changed.
 
 ## The problem
