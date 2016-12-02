@@ -30,6 +30,8 @@ public class Parent()
 }
 ```
 
+Notice that in this example the `Children` property is get-only.  This is important when using event-raising collections; if we allowed it to be settable then we would be permitting the replacement of our event-raising collection with a completely different instance.  That new instance may or may not be an event-raising collection at all and even if it is then we may or may not have subscribed to its events.  For scenarios where you wish to permit this, and to preserve the event subscriptions, you should consider an [[event-raising collection wrapper|using-event-raising-collection-wrappers]].
+
 ## Subscribing to events
 There are four events available to every event-raising collection instance:
 
