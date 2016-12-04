@@ -54,3 +54,13 @@ This enables us to intercept the assignment and take appropriate action.
 
 **[[Learn about how to use event-raising collection wrappers|using-event-raising-collection-wrappers]]**
 
+## Binding shortcuts
+To shorten the code in occasions when your needs are simple (and some limitations are OK), some extension methods are provided for binding to the 'modify collection' events.  These work with either an event-raising collection wrapper *or* an event-raising collection itself.  The methods are:
+
+* **`SetupActions`**
+* **`SetupAfterActions`**
+* **`SetupBeforeActions`**
+
+`SetupActions` takes optional parameters indicating the actions to perform upon each of the four events are triggered.  `SetupBeforeActions` and `SetupAfterActions` work in the same way except that they only deal with the before/after events respectively.
+
+Please be aware that - as a limitation on this mechanism, it is not possible to unsubscribe from the events if listeners are added this way.  If you need to be able to unsubscribe, or to receive the full `EventArgs` instances then please use the regular .NET event subscription mechanism instead.  This convenience shortcut is intended *only* for simple scenarios in which their limitations are not a problem.
